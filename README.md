@@ -4,7 +4,7 @@ Detect and measure **pupil contraction events** from surgical eye videos.
 The pipeline uses a two-stage deep learning approach:
 1. **YOLOv8** — locates the pupil in each frame (bounding box)
 2. **Custom U-Net** — segments the exact pupil boundary
-3. **Ellipse fitting** — measures pupil diameter per frame
+3. **Ellipse fitting** — measures pupil diameter per frame 
 4. **Signal analysis** — detects contraction events from the diameter curve
 
 ---
